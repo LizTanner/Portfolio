@@ -689,14 +689,14 @@ body {
 }
 
 .minis-thumbnail {
-    width: 800px;
-    flex-shrink: 0;
+    max-width: 800px;
 }
 
 .minis-thumbnail img {
     width: 100%;
     height: auto;
     border-radius: 5px;
+    margin-bottom: 10px;
 }
 
 /* Forge, MS app dev */
