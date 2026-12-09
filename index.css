@@ -688,6 +688,17 @@ body {
     align-items: center;
 }
 
+.minis-thumbnail {
+    width: 800px;
+    flex-shrink: 0;
+}
+
+.minis-thumbnail img {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
 /* Forge, MS app dev */
 .forge-section-grey {
     background-color: #f3f3f3;
