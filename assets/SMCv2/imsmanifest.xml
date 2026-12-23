@@ -1,0 +1,300 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<manifest identifier="_68NbRymr13Q_course_id" version="1.3" xmlns="http://www.imsglobal.org/xsd/imscp_v1p1" xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_v1p3" xmlns:adlseq="http://www.adlnet.org/xsd/adlseq_v1p3" xmlns:adlnav="http://www.adlnet.org/xsd/adlnav_v1p3" xmlns:imsss="http://www.imsglobal.org/xsd/imsss" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:lom="http://ltsc.ieee.org/xsd/LOM" xsi:schemaLocation="http://www.imsglobal.org/xsd/imscp_v1p1 imscp_v1p1.xsd
+                              http://www.adlnet.org/xsd/adlcp_v1p3 adlcp_v1p3.xsd
+                              http://www.adlnet.org/xsd/adlseq_v1p3 adlseq_v1p3.xsd
+                              http://www.adlnet.org/xsd/adlnav_v1p3 adlnav_v1p3.xsd
+							  http://www.imsglobal.org/xsd/imsss imsss_v1p0.xsd
+							  http://ltsc.ieee.org/xsd/LOM lom.xsd">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>2004 4th Edition</schemaversion>
+    <adlcp:location>metadata.xml</adlcp:location>
+  </metadata>
+  <organizations default="Supporting_Multiple_Contacts_ORG">
+    <organization identifier="Supporting_Multiple_Contacts_ORG" adlseq:objectivesGlobalToSystem="false">
+      <title>Supporting Multiple Contacts</title>
+      <item identifier="_2022_SCO" identifierref="__68NbRymr13Q_course_id_RES" isvisible="true">
+        <title>Supporting Multiple Contacts</title>
+      </item>
+      <metadata>
+        <adlcp:location>metadata.xml</adlcp:location>
+      </metadata>
+      <imsss:sequencing>
+        <imsss:controlMode choice="true" flow="true" />
+      </imsss:sequencing>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="__68NbRymr13Q_course_id_RES" type="webcontent" adlcp:scormType="sco" href="index_lms.html">
+      <file href="story_content/thumbnail.jpg" />
+      <file href="mobile/60FV0HgTBWF.png" />
+      <file href="mobile/6EmoCG0wuh2_80.png" />
+      <file href="mobile/5tWQZmol2ci.png" />
+      <file href="story_content/5orjijciRX3_44100_48_0.mp3" />
+      <file href="story_content/5aGgl7RAYhX.js" />
+      <file href="mobile/5YvWdJCTTVo.png" />
+      <file href="mobile/5XsQj9bcBSQ.png" />
+      <file href="mobile/6G2fTc1LYpU.png" />
+      <file href="mobile/6FPXctpCYoS.png" />
+      <file href="story_content/6O3VwIwxkgI_44100_48_0.mp3" />
+      <file href="story_content/6qGD6QX52c7_44100_48_0.mp3" />
+      <file href="story_content/6X0DMAuVleW_44100_48_0.mp3" />
+      <file href="story_content/6D2xZKvkwtR_44100_48_0.mp3" />
+      <file href="story_content/6qpoO2JMhgZ_44100_48_0.mp3" />
+      <file href="story_content/6AzY2tr2MGG_44100_48_0.mp3" />
+      <file href="mobile/6cjIZST1W5C.png" />
+      <file href="story_content/5y0rvPYUxuD.js" />
+      <file href="story_content/66eKQcZaocI.js" />
+      <file href="story_content/WebObjects/6rJrf92IbL6/certificate1.html" />
+      <file href="story_content/WebObjects/6rJrf92IbL6/certificate1.html.bak" />
+      <file href="story_content/WebObjects/6rJrf92IbL6/pdfmake/.DS_Store" />
+      <file href="story_content/WebObjects/6rJrf92IbL6/pdfmake/pdfmake.js" />
+      <file href="story_content/WebObjects/6rJrf92IbL6/pdfmake/pdfmake.js.map" />
+      <file href="story_content/WebObjects/6rJrf92IbL6/pdfmake/pdfmake.min.js" />
+      <file href="story_content/WebObjects/6rJrf92IbL6/pdfmake/pdfmake.min.js.map" />
+      <file href="story_content/WebObjects/6rJrf92IbL6/pdfmake/vfs_fonts.js" />
+      <file href="story_content/WebObjects/6rJrf92IbL6/pdfmake/fonts/.DS_Store" />
+      <file href="story_content/WebObjects/6rJrf92IbL6/pdfmake/fonts/Roboto/Roboto-Italic.ttf" />
+      <file href="story_content/WebObjects/6rJrf92IbL6/pdfmake/fonts/Roboto/Roboto-Medium.ttf" />
+      <file href="story_content/WebObjects/6rJrf92IbL6/pdfmake/fonts/Roboto/Roboto-MediumItalic.ttf" />
+      <file href="story_content/WebObjects/6rJrf92IbL6/pdfmake/fonts/Roboto/Roboto-Regular.ttf" />
+      <file href="mobile/6rJrf92IbL6658ueYYmbBY{Width=1900, Height=1060}Light.png" />
+      <file href="story_content/5i9MzYpMFYz.js" />
+      <file href="story_content/5YKRC6FQocN_44100_48_0.mp3" />
+      <file href="mobile/6QxOxWWvqW9.png" />
+      <file href="mobile/6GlnVmVMVKY.png" />
+      <file href="mobile/64DxX9bstc0.png" />
+      <file href="story_content/WebObjects/6ngdDnaGk5Y/certificate1.html" />
+      <file href="story_content/WebObjects/6ngdDnaGk5Y/certificate1.html.bak" />
+      <file href="story_content/WebObjects/6ngdDnaGk5Y/pdfmake/.DS_Store" />
+      <file href="story_content/WebObjects/6ngdDnaGk5Y/pdfmake/pdfmake.js" />
+      <file href="story_content/WebObjects/6ngdDnaGk5Y/pdfmake/pdfmake.js.map" />
+      <file href="story_content/WebObjects/6ngdDnaGk5Y/pdfmake/pdfmake.min.js" />
+      <file href="story_content/WebObjects/6ngdDnaGk5Y/pdfmake/pdfmake.min.js.map" />
+      <file href="story_content/WebObjects/6ngdDnaGk5Y/pdfmake/vfs_fonts.js" />
+      <file href="story_content/WebObjects/6ngdDnaGk5Y/pdfmake/fonts/.DS_Store" />
+      <file href="story_content/WebObjects/6ngdDnaGk5Y/pdfmake/fonts/Roboto/Roboto-Italic.ttf" />
+      <file href="story_content/WebObjects/6ngdDnaGk5Y/pdfmake/fonts/Roboto/Roboto-Medium.ttf" />
+      <file href="story_content/WebObjects/6ngdDnaGk5Y/pdfmake/fonts/Roboto/Roboto-MediumItalic.ttf" />
+      <file href="story_content/WebObjects/6ngdDnaGk5Y/pdfmake/fonts/Roboto/Roboto-Regular.ttf" />
+      <file href="mobile/6ngdDnaGk5Y5vjNWOjbUIa{Width=1900, Height=1060}Light.png" />
+      <file href="story_content/5vd0JvFqo6W_44100_48_0.mp3" />
+      <file href="story_content/6hsGG686jev_44100_48_0.mp3" />
+      <file href="story_content/6JU9D5aArLz_44100_48_0.mp3" />
+      <file href="mobile/6CwNxUTtydR.png" />
+      <file href="story_content/6o87B2RPHKL_44100_48_0.mp3" />
+      <file href="story_content/6jyFMLGqhkV_44100_48_0.mp3" />
+      <file href="story_content/video_6HyXHRKgwvx_22_48_504x942.mp4" />
+      <file href="mobile/poster_5Z7v5hYDm6S_video_6HyXHRKgwvx_22_48_504x942.jpg" />
+      <file href="mobile/63IZNMLmBNx.png" />
+      <file href="mobile/5fyt8YLJt01.png" />
+      <file href="story_content/5bb6ewvsdY9_44100_48_0.mp3" />
+      <file href="story_content/6bqkamJmTNi_44100_48_0.mp3" />
+      <file href="story_content/5jyxfOleTzP_44100_48_0.mp3" />
+      <file href="story_content/6ZfpaXvzQFu_44100_48_0.mp3" />
+      <file href="story_content/6f2u6WR3Igi_44100_48_0.mp3" />
+      <file href="story_content/5XXf9OIKujP_44100_48_0.mp3" />
+      <file href="story_content/WebObjects/6EW8oA8djTu/certificate1.html" />
+      <file href="story_content/WebObjects/6EW8oA8djTu/certificate1.html.bak" />
+      <file href="story_content/WebObjects/6EW8oA8djTu/pdfmake/.DS_Store" />
+      <file href="story_content/WebObjects/6EW8oA8djTu/pdfmake/pdfmake.js" />
+      <file href="story_content/WebObjects/6EW8oA8djTu/pdfmake/pdfmake.js.map" />
+      <file href="story_content/WebObjects/6EW8oA8djTu/pdfmake/pdfmake.min.js" />
+      <file href="story_content/WebObjects/6EW8oA8djTu/pdfmake/pdfmake.min.js.map" />
+      <file href="story_content/WebObjects/6EW8oA8djTu/pdfmake/vfs_fonts.js" />
+      <file href="story_content/WebObjects/6EW8oA8djTu/pdfmake/fonts/.DS_Store" />
+      <file href="story_content/WebObjects/6EW8oA8djTu/pdfmake/fonts/Roboto/Roboto-Italic.ttf" />
+      <file href="story_content/WebObjects/6EW8oA8djTu/pdfmake/fonts/Roboto/Roboto-Medium.ttf" />
+      <file href="story_content/WebObjects/6EW8oA8djTu/pdfmake/fonts/Roboto/Roboto-MediumItalic.ttf" />
+      <file href="story_content/WebObjects/6EW8oA8djTu/pdfmake/fonts/Roboto/Roboto-Regular.ttf" />
+      <file href="mobile/6EW8oA8djTu6lejusZjuvm{Width=1900, Height=1060}Light.png" />
+      <file href="story_content/6YkB9plYNnd_44100_48_0.mp3" />
+      <file href="story_content/6bu3bnawS25_44100_48_0.mp3" />
+      <file href="story_content/6UAwkZcMrfy_44100_48_0.mp3" />
+      <file href="story_content/6Q3YnZdqh3x_44100_48_0.mp3" />
+      <file href="story_content/5tslx2MlbX2_44100_48_0.mp3" />
+      <file href="story_content/5mrlKzEgyfl_44100_48_0.mp3" />
+      <file href="story_content/6KDHIpHyxpO_44100_48_0.mp3" />
+      <file href="story_content/WebObjects/5WwWlUquLNU/certificate1.html" />
+      <file href="story_content/WebObjects/5WwWlUquLNU/certificate1.html.bak" />
+      <file href="story_content/WebObjects/5WwWlUquLNU/pdfmake/.DS_Store" />
+      <file href="story_content/WebObjects/5WwWlUquLNU/pdfmake/pdfmake.js" />
+      <file href="story_content/WebObjects/5WwWlUquLNU/pdfmake/pdfmake.js.map" />
+      <file href="story_content/WebObjects/5WwWlUquLNU/pdfmake/pdfmake.min.js" />
+      <file href="story_content/WebObjects/5WwWlUquLNU/pdfmake/pdfmake.min.js.map" />
+      <file href="story_content/WebObjects/5WwWlUquLNU/pdfmake/vfs_fonts.js" />
+      <file href="story_content/WebObjects/5WwWlUquLNU/pdfmake/fonts/.DS_Store" />
+      <file href="story_content/WebObjects/5WwWlUquLNU/pdfmake/fonts/Roboto/Roboto-Italic.ttf" />
+      <file href="story_content/WebObjects/5WwWlUquLNU/pdfmake/fonts/Roboto/Roboto-Medium.ttf" />
+      <file href="story_content/WebObjects/5WwWlUquLNU/pdfmake/fonts/Roboto/Roboto-MediumItalic.ttf" />
+      <file href="story_content/WebObjects/5WwWlUquLNU/pdfmake/fonts/Roboto/Roboto-Regular.ttf" />
+      <file href="mobile/5WwWlUquLNU63qkVyXVZW2{Width=1900, Height=1060}Light.png" />
+      <file href="story_content/video_6YhR9KsTinp_22_48_1728x1080.mp4" />
+      <file href="story_content/5l5R5DRjHkv_captions.js" />
+      <file href="mobile/6ZPiHBVi73F.png" />
+      <file href="story_content/WebObjects/5eGmfQH9nvZ/certificate1.html" />
+      <file href="story_content/WebObjects/5eGmfQH9nvZ/certificate1.html.bak" />
+      <file href="story_content/WebObjects/5eGmfQH9nvZ/pdfmake/.DS_Store" />
+      <file href="story_content/WebObjects/5eGmfQH9nvZ/pdfmake/pdfmake.js" />
+      <file href="story_content/WebObjects/5eGmfQH9nvZ/pdfmake/pdfmake.js.map" />
+      <file href="story_content/WebObjects/5eGmfQH9nvZ/pdfmake/pdfmake.min.js" />
+      <file href="story_content/WebObjects/5eGmfQH9nvZ/pdfmake/pdfmake.min.js.map" />
+      <file href="story_content/WebObjects/5eGmfQH9nvZ/pdfmake/vfs_fonts.js" />
+      <file href="story_content/WebObjects/5eGmfQH9nvZ/pdfmake/fonts/.DS_Store" />
+      <file href="story_content/WebObjects/5eGmfQH9nvZ/pdfmake/fonts/Roboto/Roboto-Italic.ttf" />
+      <file href="story_content/WebObjects/5eGmfQH9nvZ/pdfmake/fonts/Roboto/Roboto-Medium.ttf" />
+      <file href="story_content/WebObjects/5eGmfQH9nvZ/pdfmake/fonts/Roboto/Roboto-MediumItalic.ttf" />
+      <file href="story_content/WebObjects/5eGmfQH9nvZ/pdfmake/fonts/Roboto/Roboto-Regular.ttf" />
+      <file href="mobile/5eGmfQH9nvZ6nx7AN9vNn3{Width=1900, Height=1060}Light.png" />
+      <file href="story_content/6pimrFHmzL6_44100_48_0.mp3" />
+      <file href="story_content/6i7tc3Mf64Q_44100_48_0.mp3" />
+      <file href="story_content/5yJIp4GnPzT_44100_48_0.mp3" />
+      <file href="story_content/6U3XalL8YuG_44100_48_0.mp3" />
+      <file href="story_content/699i4Os0gAB_44100_48_0.mp3" />
+      <file href="story_content/video_5W9iXzVopWx_22_48_1728x1080.mp4" />
+      <file href="story_content/68CwhDdybjy_captions.js" />
+      <file href="mobile/poster_68CwhDdybjy_video_5W9iXzVopWx_22_48_1728x1080.jpg" />
+      <file href="story_content/63j8tXvALrd_44100_48_0.mp3" />
+      <file href="story_content/624vW2GR4cR_44100_48_0.mp3" />
+      <file href="story_content/6OB9SeeOhe9_44100_48_0.mp3" />
+      <file href="story_content/6KerWlf6BEs_44100_48_0.mp3" />
+      <file href="story_content/6rjFSMiPN7R_44100_48_0.mp3" />
+      <file href="story_content/5pNXZLJ1X38_44100_48_0.mp3" />
+      <file href="mobile/6JLfdEBYbIH.png" />
+      <file href="story_content/6JBAL6KeNwH_44100_48_0.mp3" />
+      <file href="story_content/6kX6t31baSK_44100_48_0.mp3" />
+      <file href="story_content/6NIF51FP7Dz_44100_48_0.mp3" />
+      <file href="story_content/5v90h3HZP4k_44100_48_0.mp3" />
+      <file href="story_content/6KUYK7YXAjN_44100_48_0.mp3" />
+      <file href="story_content/video_6CzB4D1hhhs_22_48_1728x1080.mp4" />
+      <file href="story_content/5wanO1gtbao_captions.js" />
+      <file href="mobile/poster_5wanO1gtbao_video_6CzB4D1hhhs_22_48_1728x1080.jpg" />
+      <file href="mobile/6318vKuqKNW_P_0_0_1200_604.png" />
+      <file href="story_content/5bkwSwtZsGy_44100_48_0.mp3" />
+      <file href="story_content/5ndQfI7xvFQ_44100_48_0.mp3" />
+      <file href="story_content/6TbnpJMCHy0_44100_48_0.mp3" />
+      <file href="story_content/6SM216zVWQa_44100_48_0.mp3" />
+      <file href="mobile/5fA2WgHQFRn.png" />
+      <file href="story_content/WebObjects/6Lp4O8upqTE/certificate1.html" />
+      <file href="story_content/WebObjects/6Lp4O8upqTE/certificate1.html.bak" />
+      <file href="story_content/WebObjects/6Lp4O8upqTE/pdfmake/.DS_Store" />
+      <file href="story_content/WebObjects/6Lp4O8upqTE/pdfmake/pdfmake.js" />
+      <file href="story_content/WebObjects/6Lp4O8upqTE/pdfmake/pdfmake.js.map" />
+      <file href="story_content/WebObjects/6Lp4O8upqTE/pdfmake/pdfmake.min.js" />
+      <file href="story_content/WebObjects/6Lp4O8upqTE/pdfmake/pdfmake.min.js.map" />
+      <file href="story_content/WebObjects/6Lp4O8upqTE/pdfmake/vfs_fonts.js" />
+      <file href="story_content/WebObjects/6Lp4O8upqTE/pdfmake/fonts/.DS_Store" />
+      <file href="story_content/WebObjects/6Lp4O8upqTE/pdfmake/fonts/Roboto/Roboto-Italic.ttf" />
+      <file href="story_content/WebObjects/6Lp4O8upqTE/pdfmake/fonts/Roboto/Roboto-Medium.ttf" />
+      <file href="story_content/WebObjects/6Lp4O8upqTE/pdfmake/fonts/Roboto/Roboto-MediumItalic.ttf" />
+      <file href="story_content/WebObjects/6Lp4O8upqTE/pdfmake/fonts/Roboto/Roboto-Regular.ttf" />
+      <file href="mobile/6Lp4O8upqTE5dQ86HBnGAC{Width=1900, Height=1060}Light.png" />
+      <file href="story_content/6WsWgCJEZUc_44100_48_0.mp3" />
+      <file href="story_content/6ef5gvwSv5V_44100_48_0.mp3" />
+      <file href="story_content/video_5exD2t6enTw_22_48_344x608.mp4" />
+      <file href="story_content/5tCBN34wxRO_captions.js" />
+      <file href="mobile/poster_5tCBN34wxRO_video_5exD2t6enTw_22_48_344x608.jpg" />
+      <file href="story_content/video_6cIiIuoouM1_22_48_344x608.mp4" />
+      <file href="story_content/6Q9zxHdtMxE_captions.js" />
+      <file href="mobile/poster_6Q9zxHdtMxE_video_6cIiIuoouM1_22_48_344x608.jpg" />
+      <file href="story_content/68hRa1WKwHG_44100_48_0.mp3" />
+      <file href="story_content/6TOONI2hTRM_44100_48_0.mp3" />
+      <file href="story_content/video_5Z5JhI0ui4I_22_48_864x608.mp4" />
+      <file href="story_content/6gos7tP13le_captions.js" />
+      <file href="mobile/poster_6gos7tP13le_video_5Z5JhI0ui4I_22_48_864x608.jpg" />
+      <file href="story_content/69B5N6ONfWo_44100_48_0.mp3" />
+      <file href="mobile/65kckIuEjrv_P_0_0_1200_658.png" />
+      <file href="story_content/6rhlFejmTgC_44100_48_0.mp3" />
+      <file href="story_content/6OVnN4eblxw_44100_48_0.mp3" />
+      <file href="story_content/6pmkEUBZ9yL_44100_48_0.mp3" />
+      <file href="story_content/5xp2eytooQU_44100_48_0.mp3" />
+      <file href="story_content/6ZAkqnlDJeG_44100_48_0.mp3" />
+      <file href="story_content/6Q53c3w4EC7_44100_48_0.mp3" />
+      <file href="story_content/WebObjects/5v4UUGeoYBF/certificate1.html" />
+      <file href="story_content/WebObjects/5v4UUGeoYBF/certificate1.html.bak" />
+      <file href="story_content/WebObjects/5v4UUGeoYBF/pdfmake/.DS_Store" />
+      <file href="story_content/WebObjects/5v4UUGeoYBF/pdfmake/pdfmake.js" />
+      <file href="story_content/WebObjects/5v4UUGeoYBF/pdfmake/pdfmake.js.map" />
+      <file href="story_content/WebObjects/5v4UUGeoYBF/pdfmake/pdfmake.min.js" />
+      <file href="story_content/WebObjects/5v4UUGeoYBF/pdfmake/pdfmake.min.js.map" />
+      <file href="story_content/WebObjects/5v4UUGeoYBF/pdfmake/vfs_fonts.js" />
+      <file href="story_content/WebObjects/5v4UUGeoYBF/pdfmake/fonts/.DS_Store" />
+      <file href="story_content/WebObjects/5v4UUGeoYBF/pdfmake/fonts/Roboto/Roboto-Italic.ttf" />
+      <file href="story_content/WebObjects/5v4UUGeoYBF/pdfmake/fonts/Roboto/Roboto-Medium.ttf" />
+      <file href="story_content/WebObjects/5v4UUGeoYBF/pdfmake/fonts/Roboto/Roboto-MediumItalic.ttf" />
+      <file href="story_content/WebObjects/5v4UUGeoYBF/pdfmake/fonts/Roboto/Roboto-Regular.ttf" />
+      <file href="mobile/5v4UUGeoYBF5sx0BfnOHbR{Width=1900, Height=1060}Light.png" />
+      <file href="mobile/60JBYnB9NnF.png" />
+      <file href="mobile/5dNyH2uGPL3.png" />
+      <file href="story_content/6KMgeLF5GSV_44100_48_0.mp3" />
+      <file href="story_content/6cGsPINb6px_44100_48_0.mp3" />
+      <file href="story_content/6W167eJpRre_44100_48_0.mp3" />
+      <file href="story_content/6lGgv7eNsib_44100_48_0.mp3" />
+      <file href="story_content/6Zt4g9Sfe5y_44100_48_0.mp3" />
+      <file href="mobile/6Q4U37m7wf5.png" />
+      <file href="story_content/WebObjects/5Vl1Dk8pquM/certificate1.html" />
+      <file href="story_content/WebObjects/5Vl1Dk8pquM/certificate1.html.bak" />
+      <file href="story_content/WebObjects/5Vl1Dk8pquM/pdfmake/.DS_Store" />
+      <file href="story_content/WebObjects/5Vl1Dk8pquM/pdfmake/pdfmake.js" />
+      <file href="story_content/WebObjects/5Vl1Dk8pquM/pdfmake/pdfmake.js.map" />
+      <file href="story_content/WebObjects/5Vl1Dk8pquM/pdfmake/pdfmake.min.js" />
+      <file href="story_content/WebObjects/5Vl1Dk8pquM/pdfmake/pdfmake.min.js.map" />
+      <file href="story_content/WebObjects/5Vl1Dk8pquM/pdfmake/vfs_fonts.js" />
+      <file href="story_content/WebObjects/5Vl1Dk8pquM/pdfmake/fonts/.DS_Store" />
+      <file href="story_content/WebObjects/5Vl1Dk8pquM/pdfmake/fonts/Roboto/Roboto-Italic.ttf" />
+      <file href="story_content/WebObjects/5Vl1Dk8pquM/pdfmake/fonts/Roboto/Roboto-Medium.ttf" />
+      <file href="story_content/WebObjects/5Vl1Dk8pquM/pdfmake/fonts/Roboto/Roboto-MediumItalic.ttf" />
+      <file href="story_content/WebObjects/5Vl1Dk8pquM/pdfmake/fonts/Roboto/Roboto-Regular.ttf" />
+      <file href="mobile/5Vl1Dk8pquM5YwIfTtddcg{Width=1900, Height=1060}Light.png" />
+      <file href="meta.xml" />
+      <file href="story_content/user.js" />
+      <file href="html5/data/css/output.min.css" />
+      <file href="html5/data/js/5f6M1WElmhC.js" />
+      <file href="html5/data/js/5gc5dvctUph.js" />
+      <file href="html5/data/js/5gVfhHE6G2X.js" />
+      <file href="html5/data/js/5iiHwrABobE.js" />
+      <file href="html5/data/js/5jKE0BF7XJJ.js" />
+      <file href="html5/data/js/5lczAV9yvpE.js" />
+      <file href="html5/data/js/5mgnPBJVnZ4.js" />
+      <file href="html5/data/js/5wkJloWb7j2.js" />
+      <file href="html5/data/js/5YQLPAEjv7M.js" />
+      <file href="html5/data/js/6C5Rp6xCAzQ.js" />
+      <file href="html5/data/js/6dUNaHIHCqA.js" />
+      <file href="html5/data/js/6fTPeBnd2Gn.js" />
+      <file href="html5/data/js/6gAj1YVbmKU.js" />
+      <file href="html5/data/js/6gRBRR7erB7.js" />
+      <file href="html5/data/js/6HE0PVrUZay.js" />
+      <file href="html5/data/js/6kXdHt6Q5nI.js" />
+      <file href="html5/data/js/6LkyS1Zbg0B.js" />
+      <file href="html5/data/js/6MLHDJdv2m3.js" />
+      <file href="html5/data/js/6my9SbQkQoF.js" />
+      <file href="html5/data/js/6NsFVAcgtKn.js" />
+      <file href="html5/data/js/6ObLnXY1EpS.js" />
+      <file href="html5/data/js/6QUf0tS0mjU.js" />
+      <file href="html5/data/js/6TxAAjk18J6.js" />
+      <file href="html5/data/js/6WFzWgR3bvN.js" />
+      <file href="html5/data/js/6WH9dxXRY4p.js" />
+      <file href="html5/data/js/6YnqV9H0ks5.js" />
+      <file href="html5/data/js/data.js" />
+      <file href="html5/data/js/frame.js" />
+      <file href="html5/data/js/paths.js" />
+      <file href="html5/lib/scripts/bootstrapper.min.js" />
+      <file href="html5/lib/scripts/frame.desktop.min.js" />
+      <file href="html5/lib/scripts/frame.mobile.min.js" />
+      <file href="html5/lib/scripts/slides.min.js" />
+      <file href="html5/lib/stylesheets/desktop.min.css" />
+      <file href="html5/lib/stylesheets/mobile.min.css" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-bold.woff" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-light.woff" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-regular.woff" />
+      <file href="analytics-frame.html" />
+      <file href="story.html" />
+      <file href="index_lms.html" />
+      <file href="lms/AICCComm.html" />
+      <file href="lms/blank.html" />
+      <file href="lms/browsersniff.js" />
+      <file href="lms/goodbye.html" />
+      <file href="lms/scormdriver.js" />
+    </resource>
+  </resources>
+</manifest>
